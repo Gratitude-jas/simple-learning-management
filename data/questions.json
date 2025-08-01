@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is the output of print(2 ** 3)?",
+        "options": [
+            "A. 6",
+            "B. 8",
+            "C. 9",
+            "D. 5"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "what is the national bird of India",
+        "options": [
+            "A. peacock",
+            "B. crow",
+            "C. dove",
+            "D. cukoo"
+        ],
+        "answer": "A"
+    }
+]
